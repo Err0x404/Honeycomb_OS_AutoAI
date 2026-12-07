@@ -10,22 +10,6 @@ The core Ollama connection, interactive terminal, model discovery, DIRECT mode, 
 
 ---
 
-## 📸 Screenshots & Demos
-
-*(Add your screenshots here! Here are some suggested titles for your images)*
-
-* **1. Interactive Terminal & DIRECT Mode:**
-`![DIRECT Mode Demo](screenshots/direct_mode.png)`
-*Showing the startup lobby, model selection, and a fast response in DIRECT mode.*
-* **2. DEV Mode Orchestration:**
-`![DEV Mode Demo](screenshots/dev_mode.png)`
-*Showing the Brain analyzing the task, assigning models, and the Executor/Reviewer handoff.*
-* **3. Complex Output Generation:**
-`![Complex Output Demo](screenshots/complex_output.png)`
-*Showing the model generating a complex math formula or a full multiplication table without truncation.*
-
----
-
 ## 🌟 What it provides
 
 * **Real Ollama Communication**: Uses `/api/tags` to discover models and `/api/chat` for real inference.
@@ -264,4 +248,18 @@ This software is provided "as is", without warranty of any kind, express or impl
 
 ---
 
-貼進去後，記得確認檔案開頭第一行就是 `# 🍯 Honeycomb OS (AutoAI)`，不要有前導中文或 ````markdown`，點 **Preview** 就能看到完整渲染效果了。
+## 📸 Screenshots & Demos
+
+
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./picture/Honeycomb%20OS%20(AutoAI)Beta1.0_screenshot_2026-12-08%20003900.png" width="600" alt="Banner">
+</p>
+
+
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./picture/Honeycomb%20OS%20(AutoAI)Beta1.0_screenshot_%202026-12-08%20010024.png" width="600" alt="Banner">
+</p>
+
+---
