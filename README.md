@@ -11,7 +11,7 @@ Honeycomb OS is a cross-platform terminal platform designed for local Ollama mod
 
 ---
 
-# Development Log
+# 🚧  Development Log
 
 **Status: Beta 1.0**
 
@@ -25,6 +25,14 @@ The core Ollama connection, interactive terminal, model discovery, DIRECT mode, 
 * Git rollback must be used carefully in a dirty working tree and is disabled with `--no-git`.
 * Cloud fallback is optional and remains disabled unless configured with an API key.
 * Full end-to-end coverage for every platform and GPU backend is not yet complete.
+
+---
+
+## ⬇️ Download
+
+* github releases
+* 
+https://github.com/Err0x404/Honeycomb_OS_AutoAI/releases
 
 ---
 
