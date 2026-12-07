@@ -280,7 +280,7 @@ Mathematical Calculations in Different Languages
   <img src="./picture/JP_screenshot_%202026-12-08%20010024.png" width="600" alt="Banner">
 </p>
 
-## Korean Language Go AI Game Program Design
+## Korean Language Game Program Design
 
 <p align="center">
   <img src="./picture/KOR_Beta1.0_screenshot_%202026-12-08%20012456.png" width="600" alt="Banner">
