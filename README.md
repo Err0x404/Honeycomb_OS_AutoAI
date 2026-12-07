@@ -3,10 +3,15 @@
 **Local AI Orchestration Platform**
 
 Honeycomb OS is a cross-platform terminal platform designed for local Ollama models. It provides a clean, high-speed single-model chat experience (DIRECT) by default, and an advanced multi-role development workflow (DEV) that enables AI to plan, implement, and perform adversarial reviews.
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./picture/BANNER01_Beta1.0_screenshot_%202026-12-08%2001332700.png" width="600" alt="Banner">
+  <img src="./picture/BANNER02_Beta1.0_screenshot_%202026-12-08%200133271.png" width="600" alt="Banner">
+</p>
 
+---
 
-**Development Log**
-
+# Development Log
 ## Status: Beta 1.0
 
 The core Ollama connection, interactive terminal, model discovery, DIRECT mode, and DEV orchestration flow are implemented. Currently hardening: resource lifecycle control, complete human-in-the-loop interruption, and full end-to-end test coverage across all platforms.
@@ -258,18 +263,18 @@ Mathematical Calculations in Different Languages
 ## English-language formula for calculating Pi
 <!-- 圖片置中 -->
 <p align="center">
-  <img src="./picture/Honeycomb%20OS%20(AutoAI)Beta1.0_screenshot_2026-12-08%20003900.png" width="600" alt="Banner">
+  <img src="./picture/EN_screenshot_2026-12-08%20003900.png" width="600" alt="Banner">
 </p>
 
 ## Japanese-Language Multiplication Table
 <!-- 圖片置中 -->
 <p align="center">
-  <img src="./picture/Honeycomb%20OS%20(AutoAI)Beta1.0_screenshot_%202026-12-08%20010024.png" width="600" alt="Banner">
+  <img src="./picture/JP_screenshot_%202026-12-08%20010024.png" width="600" alt="Banner">
 </p>
 
 ## Korean Language Go AI Game Program Design
 
 <p align="center">
-  <img src="./picture/Honeycomb%20OS%20(AutoAI)Beta1.0_screenshot_%202026-12-08%20012456.png" width="600" alt="Banner">
+  <img src="./picture/KOR_Beta1.0_screenshot_%202026-12-08%20012456.png" width="600" alt="Banner">
 </p>
 ---
