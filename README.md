@@ -12,9 +12,19 @@ Honeycomb OS is a cross-platform terminal platform designed for local Ollama mod
 ---
 
 # Development Log
-## Status: Beta 1.0
+
+**Status: Beta 1.0**
 
 The core Ollama connection, interactive terminal, model discovery, DIRECT mode, and DEV orchestration flow are implemented. Currently hardening: resource lifecycle control, complete human-in-the-loop interruption, and full end-to-end test coverage across all platforms.
+
+**⚠️ Current Beta Limitations**
+
+* The request semaphore serializes calls within one Orchestrator instance; it is not a system-wide lock across all Ollama clients.
+* Full model unload verification is not guaranteed by `keep_alive` alone.
+* Human-in-the-loop pause/stop input is still being hardened for all terminal environments.
+* Git rollback must be used carefully in a dirty working tree and is disabled with `--no-git`.
+* Cloud fallback is optional and remains disabled unless configured with an API key.
+* Full end-to-end coverage for every platform and GPU backend is not yet complete.
 
 ---
 
@@ -211,16 +221,6 @@ python -m pytest -q
 
 ```
 
----
-
-## ⚠️ Current Beta Limitations
-
-* The request semaphore serializes calls within one Orchestrator instance; it is not a system-wide lock across all Ollama clients.
-* Full model unload verification is not guaranteed by `keep_alive` alone.
-* Human-in-the-loop pause/stop input is still being hardened for all terminal environments.
-* Git rollback must be used carefully in a dirty working tree and is disabled with `--no-git`.
-* Cloud fallback is optional and remains disabled unless configured with an API key.
-* Full end-to-end coverage for every platform and GPU backend is not yet complete.
 
 ---
 
