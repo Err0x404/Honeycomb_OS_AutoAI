@@ -250,6 +250,8 @@ This software is provided "as is", without warranty of any kind, express or impl
 
 ## 📸 Screenshots & Demos
 
+Mathematical Calculations in Different Languages
+
 
 <!-- 圖片置中 -->
 <p align="center">
