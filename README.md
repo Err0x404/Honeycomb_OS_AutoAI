@@ -13,6 +13,19 @@ Honeycomb OS is a cross-platform terminal platform designed for local Ollama mod
 
 # 🚧  Development Log
 
+**Status: Beta 1.0.2 (Pre-release)**
+
+Local-first Ollama connection, interactive terminal, model discovery, DIRECT/DEV/PLAN modes, and `/agent` autonomous orchestration are implemented. Beta 1.0.2 adds P0 evidence-driven self-repair, P1 structured project memory and team routing, P2 authorized live-data checks, an OpenAI-compatible adapter (LocModel settings, default-disabled), `AIRuntime` resource scheduling with a default-disabled parallel probe, and cross-platform launchers (`start.py`, `.bat`, `.sh`, `.command`). Currently hardening: repeated unattended delivery stability, test coverage for new P0–P2 paths, and full end-to-end verification across all platforms and GPU backends.
+
+**⚠️ Current Beta Limitations**
+
+- Not a production or guaranteed unattended-delivery release; platform exit code `0` does not by itself prove delivery completion.
+- Remote AI, cloud providers, LocModel, and parallel execution are disabled by default; `--local-only` restricts AI providers rather than authorized web queries, and live LocModel / multi-model parallel probes are not yet field-verified.
+- Live search results are unverified external evidence (no auto-booking/purchase), and live weather/flight checks still need end-to-end real-network validation.
+- `AIRuntime` provides admission control and RAM budgets rather than VRAM allocation or OOM guarantees; `keep_alive` alone does not guarantee full model unload, and Ollama auto-updates/restarts can interrupt connections.
+- Human-in-the-loop interruption, `--acceptance-script` execution (non-sandboxed; run only trusted scripts), and Git rollback in dirty working trees or `--no-git` still require caution.
+- Full end-to-end coverage for every OS and GPU/offload backend is incomplete; `core.web_entry` is omitted in this build, and no `LICENSE` file is declared yet.
+
 **Status: Beta 1.0**
 
 The core Ollama connection, interactive terminal, model discovery, DIRECT mode, and DEV orchestration flow are implemented. Currently hardening: resource lifecycle control, complete human-in-the-loop interruption, and full end-to-end test coverage across all platforms.
