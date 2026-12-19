@@ -5,7 +5,7 @@
 Honeycomb OS is a cross-platform terminal platform designed for local Ollama models. It provides a clean, high-speed single-model chat experience (DIRECT) by default, and an advanced multi-role development workflow (DEV) that enables AI to plan, implement, and perform adversarial reviews.
 <!-- 圖片置中 -->
 <p align="center">
-  <img src="./picture/BANNER01_Beta1.0_screenshot_%202026-12-08%2001332700.png" width="600" alt="Banner">
+  <img src="./picture/Honeycomblogo.png" width="600" alt="Banner">
   <img src="./picture/BANNER02_Beta1.0_screenshot_%202026-12-08%200133271.png" width="600" alt="Banner">
 </p>
 
