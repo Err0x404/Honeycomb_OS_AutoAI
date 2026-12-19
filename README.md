@@ -13,7 +13,7 @@ Honeycomb OS is a cross-platform terminal platform designed for local Ollama mod
 
 # 🚧  Development Log
 
-**Status: Beta 1.0.2 (Pre-release)**
+**Status: Beta 1.0.2 (Pre-release):**
 
 Local-first Ollama connection, interactive terminal, model discovery, DIRECT/DEV/PLAN modes, and `/agent` autonomous orchestration are implemented. Beta 1.0.2 adds P0 evidence-driven self-repair, P1 structured project memory and team routing, P2 authorized live-data checks, an OpenAI-compatible adapter (LocModel settings, default-disabled), `AIRuntime` resource scheduling with a default-disabled parallel probe, and cross-platform launchers (`start.py`, `.bat`, `.sh`, `.command`). Currently hardening: repeated unattended delivery stability, test coverage for new P0–P2 paths, and full end-to-end verification across all platforms and GPU backends.
 
@@ -26,7 +26,7 @@ Local-first Ollama connection, interactive terminal, model discovery, DIRECT/DEV
 - Human-in-the-loop interruption, `--acceptance-script` execution (non-sandboxed; run only trusted scripts), and Git rollback in dirty working trees or `--no-git` still require caution.
 - Full end-to-end coverage for every OS and GPU/offload backend is incomplete; `core.web_entry` is omitted in this build, and no `LICENSE` file is declared yet.
 
-**Status: Beta 1.0**
+**Status: Beta 1.0:**
 
 The core Ollama connection, interactive terminal, model discovery, DIRECT mode, and DEV orchestration flow are implemented. Currently hardening: resource lifecycle control, complete human-in-the-loop interruption, and full end-to-end test coverage across all platforms.
 
