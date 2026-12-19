@@ -44,7 +44,7 @@ The core Ollama connection, interactive terminal, model discovery, DIRECT mode, 
 ## ⬇️ Download
 
 * github releases
-* 
+  
 https://github.com/Err0x404/Honeycomb_OS_AutoAI/releases
 
 ---
