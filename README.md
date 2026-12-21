@@ -163,19 +163,29 @@ python -m tools.parallel_probe
 ```
 
 ---
+## 🔒 Security and Privacy
 
-## 🔒 Security & Privacy
+Honeycomb OS is local-first. Do not commit API keys, `.env` files, session history (`session.json`), generated artifacts, logs, or private model data. Configure cloud credentials only through environment variables such as `OPENAI_API_KEY`.
 
-Honeycomb OS is local-first. Do not commit API keys, `.env`, `session.json`, workspace artifacts, logs, or private model data; configure credentials only via environment variables.
+## 📜 License & Attribution
 
----
+This project is released under a permissive open-source spirit, allowing the following:
 
-## 📜 License & Notices (Pending)
+1. **Commercial Use & Closed-Source Integration**: You may integrate this code into commercial products or closed-source projects.
+2. **Modification & Redistribution**: You may freely modify and redistribute the code.
+3. **Private Use**: You may freely deploy and use it internally.
 
-**Beta 1.0.2 does not declare a formal software license yet**; add a `LICENSE` file before public distribution or accepting contributions (previous `Beta_1.0` notes referenced MIT, so clarify whether MIT is retained or superseded before a formal release). Third-party dependencies (`httpx`, `PyYAML`, `psutil`, `rich`, `pytest`), Ollama, and local models remain subject to their respective licenses.
+> ⚠️ **Mandatory Condition (Attribution)**  
+> For any commercial use, modification, distribution, or private use, you **MUST** explicitly state the original source in any copies or derivative works.
+> - Example Format: `This project is based in part or in whole on the open-source [Honeycomb OS](https://github.com/Err0x404/Honeycomb_OS_AutoAI) project.`
 
-This software is provided "as is", without warranty of any kind, express or implied.
+### Disclaimer
 
+This software is provided `"as is"`, without warranty of any kind, express or implied (including but not limited to the warranties of merchantability, fitness for a particular purpose). The original author is not liable for any direct or indirect damages arising from the use of this software, and no patent license is granted.
+
+## 🔗 Original Repository
+
+- [https://github.com/Err0x404/Honeycomb_OS_AutoAI](https://github.com/Err0x404/Honeycomb_OS_AutoAI)
 ---
 
 ## 🔗 Original Repository
